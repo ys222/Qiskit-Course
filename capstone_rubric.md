@@ -1,0 +1,1 @@
+Capstone rubric: code 30, innovation 20, experiments 25, report 15, bonus 10
